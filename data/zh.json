@@ -249,16 +249,6 @@
         "note": "有移植版*"
       },
       {
-        "name": "JQ版改版[GMS]",
-        "links": [
-          { "text": "官方群1", "href": "https://qm.qq.com/q/RWxHQV0wc6" },
-          { "text": "官方群2", "href": "https://qm.qq.com/q/znS0tM5pAG" },
-          { "text": "B站(喜欢藿藿的龙玲安)", "href": "https://space.bilibili.com/671240960" },
-          { "text": "B站(喜欢小碗的龙玲儿)[小号]", "href": "https://space.bilibili.com/3546721474841356" }
-        ],
-        "note": "已停更；内测；有移植版*"
-      },
-      {
         "name": "地狱拓展版(HEX)改版[GMS]",
         "links": [
           { "text": "官方群", "href": "http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=Fi5UKGYtWZkZvltWiZEXKmTtuChRkt2W&authKey=n3xB2a%2FNe4SxZ1EE%2F5G0F4ofoPKJNU%2BXHp9b9GtlQGgFkdS3h11U9k6b%2FhU21L%2Fe&noverify=0&group_code=786881743" },
@@ -266,6 +256,14 @@
           { "text": "B站(雨水-小天)", "href": "https://space.bilibili.com/1494060021" }
         ],
         "note": "有移植版*"
+      },
+      {
+        "name": "Extend改版[Unity]",
+        "links": [
+          { "text": "官方群(964829098)", "href": "https://qm.qq.com/q/n2oiQyh928" },
+          { "text": "B站(the_ender_dragon)", "href": "https://space.bilibili.com/3493076829997403" }
+        ],
+        "note": "有官方 Android 版本"
       },
       {
         "name": "圣骑士版(SQS)改版[GMS]",
@@ -282,6 +280,16 @@
           { "text": "B站(玛吉雅葡萄MagiaGrape)", "href": "https://space.bilibili.com/480865476" }
         ],
         "note": "已停更，下载仅限官方群"
+      },
+      {
+        "name": "JQ版改版[GMS]",
+        "links": [
+          { "text": "官方群1", "href": "https://qm.qq.com/q/RWxHQV0wc6" },
+          { "text": "官方群2", "href": "https://qm.qq.com/q/znS0tM5pAG" },
+          { "text": "B站(喜欢藿藿的龙玲安)", "href": "https://space.bilibili.com/671240960" },
+          { "text": "B站(喜欢小碗的龙玲儿)[小号]", "href": "https://space.bilibili.com/3546721474841356" }
+        ],
+        "note": "已停更；内测；有移植版*"
       },
       {
         "name": "天星(TX)版[GMS][争议]",
